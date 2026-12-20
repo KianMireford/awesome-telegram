@@ -1345,3 +1345,21 @@ A curated, auto-updated list of 657 public Telegram channels, groups and bots �
 © TGbox. The list is available under [CC BY-NC-ND 4.0](LICENSE): share it with attribution to “[TGbox](https://tgbox.cc/en)”, but no commercial use and no adaptations, including building a similar directory from it. Versions before 2026-11-19 were CC BY 4.0. The generator script is MIT.
 
 <div align="center"><sub>If this list helped you, a ⭐ helps others find it.</sub></div>
+
+
+## API Reference
+
+Full API documentation is available at:
+
+- **Production**: https://awesome-telegram.example.com/api/docs
+- **Local dev**: `http://localhost:8080/v3/api-docs`
+
+### Quick Examples
+```bash
+# Get items
+curl -H 'Authorization: Bearer $TOKEN' https://awesome-telegram.example.com/api/v1/items
+
+# Create item
+curl -X POST -H 'Content-Type: application/json' \
+  -d '{"name":"test"}' https://awesome-telegram.example.com/api/v1/items
+```
