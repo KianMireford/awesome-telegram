@@ -1363,3 +1363,10 @@ curl -H 'Authorization: Bearer $TOKEN' https://awesome-telegram.example.com/api/
 curl -X POST -H 'Content-Type: application/json' \
   -d '{"name":"test"}' https://awesome-telegram.example.com/api/v1/items
 ```
+
+
+## ⚙️ Workflow
+Test flow in staging environment first.
+Backup your flow definitions.
+## 📄 License
+Apache-2.0
