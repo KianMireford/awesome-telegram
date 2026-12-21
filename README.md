@@ -1370,3 +1370,10 @@ Test flow in staging environment first.
 Backup your flow definitions.
 ## 📄 License
 Apache-2.0
+
+
+## 🛠 Troubleshooting
+Please check existing issues and docs before opening new issues.
+## 📦 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+> Tip: Watch this repo to get update notifications.
