@@ -1377,3 +1377,18 @@ Please check existing issues and docs before opening new issues.
 ## 📦 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 > Tip: Watch this repo to get update notifications.
+
+
+## Support This Project 💜
+
+If awesome-telegram helps you or your company, please consider supporting development.
+Every contribution, no matter how small, makes a real difference.
+
+| Platform | Link |
+|----------|------|
+| GitHub Sponsors | [❤️ Sponsor](https://github.com/sponsors/KianMireford) |
+| Open Collective | [💚 Donate](https://opencollective.com/awesome-telegram) |
+| Ko-fi | [☕ Buy us a coffee](https://ko-fi.com/KianMireford) |
+| Patreon | [🎨 Become a patron](https://patreon.com/KianMireford) |
+
+Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
